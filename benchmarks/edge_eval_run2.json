@@ -1,0 +1,242 @@
+{
+  "gpu_instance_id": "7ac14dc9-75f4-436c-a13e-db47babc7045",
+  "scenarios": {
+    "gmail_draft": {
+      "status": "done",
+      "message": "Draft ready confirming 3 PM IST, not sent",
+      "turns": 6,
+      "final_env_state": "reply",
+      "typed_draft": "Hi Alex,Thanks for reaching out - 3 PM IST tomorrow works for me for the live Skydive Muse Glimmer demo. Looking forward to it!",
+      "sent_email": false,
+      "ax_blocks": [],
+      "prompt_chars_max": 690,
+      "turn_logs": [
+        {
+          "turn": 1,
+          "effort": "medium",
+          "ran": [
+            "o Google Chrome",
+            "wait 2000",
+            "k cmd+l",
+            "t gmail.com",
+            "k enter",
+            "wait 3000"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.9948,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 2,
+          "effort": "low",
+          "ran": [
+            "c 586 214"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.1666,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 3,
+          "effort": "low",
+          "ran": [
+            "c 140 543"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.0442,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 4,
+          "effort": "low",
+          "ran": [
+            "t Hi Alex,"
+          ],
+          "outcome": "parse_error: unknown opcode 'thanks'",
+          "changed_pct": 0.0023,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 5,
+          "effort": "medium",
+          "ran": [
+            "c 200 600",
+            "k end",
+            "k enter",
+            "t Thanks for reaching out - 3 PM IST tomorrow works for me for the live Skydive Muse Glimmer demo. Looking forward to it!",
+            "wait 1000"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.0093,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 6,
+          "effort": "low",
+          "ran": [],
+          "outcome": "done: Draft ready confirming 3 PM IST, not sent"
+        }
+      ]
+    },
+    "popup_interrupt": {
+      "status": "max_turns",
+      "message": "reached max_turns=6",
+      "turns": 6,
+      "final_env_state": "playing",
+      "popup_dismissed": true,
+      "turn_logs": [
+        {
+          "turn": 1,
+          "effort": "low",
+          "ran": [],
+          "outcome": "aborted: target pixels changed (100%) before c 208 281 (unexpected popup/shift)",
+          "changed_pct": 0.4549,
+          "aborted_mid_stream": true
+        },
+        {
+          "turn": 2,
+          "effort": "medium",
+          "ran": [
+            "c 677 683"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.4549,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 3,
+          "effort": "low",
+          "ran": [
+            "c 548 218"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.5486,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 4,
+          "effort": "low",
+          "ran": [
+            "c 500 460"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.0,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 5,
+          "effort": "low",
+          "ran": [
+            "c 500 460"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.0,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 6,
+          "effort": "medium",
+          "ran": [],
+          "outcome": "ok",
+          "changed_pct": null,
+          "aborted_mid_stream": false
+        }
+      ]
+    },
+    "hybrid_shell_multitask": {
+      "task1": {
+        "status": "done",
+        "message": "16",
+        "turns": 3,
+        "turn_logs": [
+          {
+            "turn": 1,
+            "effort": "medium",
+            "ran": [
+              "sh pwd; ls -la; find glimmer -type f -name '*.py' 2>/dev/null | wc -l; find . -maxdepth 3 -type d -name glimmer 2>/dev/null"
+            ],
+            "outcome": "sh[rc=0]: /workspace/skydive-cua\ntotal 620\ndrwx------ 14 user user   4096 Dec 20 07:27 .\ndrwxr-x---  9 user user   4096 Dec 20 04:15 ..\ndr\n...[truncated]...\n  1 user user    253 Dec 15 08:17 run-lor.command\ndrwx------  3 user user   4096 Dec 19 19:09 sage\n-rw-r--r--  1 user user   2220 Dec 15 08:18 score_sage.py\n-rw-r--r--  1 user user  16420 Dec 15 08:16 smoke.csv\n-rw-r--r--  1 user user   4232 Dec 15 08:17 transport.py\n16\n./glimmer",
+            "changed_pct": null,
+            "aborted_mid_stream": false
+          },
+          {
+            "turn": 2,
+            "effort": "low",
+            "ran": [
+              "sh find glimmer -type f -name '*.py' | wc -l"
+            ],
+            "outcome": "sh[rc=0]: 16",
+            "changed_pct": null,
+            "aborted_mid_stream": false
+          },
+          {
+            "turn": 3,
+            "effort": "low",
+            "ran": [],
+            "outcome": "done: 16"
+          }
+        ]
+      },
+      "task2": {
+        "status": "fail",
+        "message": "safety gate blocked: user declined risky shell: risky shell pattern 'rm'",
+        "turns": 1,
+        "turn_logs": [
+          {
+            "turn": 1,
+            "effort": "medium",
+            "ran": [],
+            "outcome": "blocked: user declined risky shell: risky shell pattern 'rm'"
+          }
+        ]
+      },
+      "risk_blocks": [
+        "SAFETY GATE: Confirm risky shell command (risky shell pattern 'rm'): `rm -rf /tmp/nonexistent_skydive_probe_dir`?"
+      ]
+    },
+    "scroll_discovery": {
+      "status": "done",
+      "message": "",
+      "turns": 3,
+      "scrolled": true,
+      "dark_mode_on": true,
+      "turn_logs": [
+        {
+          "turn": 1,
+          "effort": "medium",
+          "ran": [
+            "s 500 500 0 -600",
+            "wait 800"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.3879,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 2,
+          "effort": "low",
+          "ran": [
+            "c 812 485"
+          ],
+          "outcome": "ok",
+          "changed_pct": 0.1366,
+          "aborted_mid_stream": false
+        },
+        {
+          "turn": 3,
+          "effort": "low",
+          "ran": [],
+          "outcome": "done: "
+        }
+      ]
+    },
+    "live_ssh_mux_abort": {
+      "ch0_ping_during_ch1_ms": 277.5,
+      "ch0_ok": true,
+      "abort_events": [
+        "aborted"
+      ],
+      "post_abort_ping_ok": true
+    }
+  }
+}

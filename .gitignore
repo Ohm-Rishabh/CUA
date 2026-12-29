@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.dylib
+*.so
+*.o
+.venv/
+.run/
+glimmer/.run/
+live/.run/
+*.npz
+*.wav
+*.mp4
+*.pt
+*.safetensors
+.DS_Store
+vm-id

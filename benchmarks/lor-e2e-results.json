@@ -1,0 +1,101 @@
+Connecting persistent binary stream to Muse Glimmer 1.5 GPU (6ffc5d41-9baf-4b47-8207-24cb03abadaf)...
+{
+  "model": "meta-models/Muse-Glimmer-1.5-30B (cuda-int4-text-vision)",
+  "size": "1280x800",
+  "effort": "low",
+  "source": "numpy_synthetic",
+  "diff_dylib_loaded": true,
+  "ping_rtt_ms": {
+    "n": 8,
+    "min": 272.21,
+    "p50": 274.67,
+    "p95": 321.12,
+    "max": 340.88
+  },
+  "delta_stream": {
+    "bytes": {
+      "n": 9,
+      "min": 196.0,
+      "p50": 225.0,
+      "p95": 240.2,
+      "max": 245.0
+    },
+    "mac_enc_ms": {
+      "n": 9,
+      "min": 2.59,
+      "p50": 2.78,
+      "p95": 3.05,
+      "max": 3.1
+    },
+    "gpu_decode_ms": {
+      "n": 9,
+      "min": 0.2,
+      "p50": 0.24,
+      "p95": 0.31,
+      "max": 0.32
+    },
+    "wire_ms": {
+      "n": 9,
+      "min": 274.19,
+      "p50": 275.92,
+      "p95": 276.88,
+      "max": 277.33
+    }
+  },
+  "visual_qa": [
+    {
+      "label": "describe_screen",
+      "image": "fixtures/00.png",
+      "prompt": "<default_describe>",
+      "upload_kb": 181.5,
+      "mac_enc_ms": 3.15,
+      "rtt_ms": 3483.6,
+      "wire_ms": 2493.7,
+      "decode_ms": 4.271,
+      "jpeg_ms": 14.54,
+      "ttft_ms": 413.4,
+      "prefill_tok_s": 3183.5,
+      "decode_tok_s": 310.7,
+      "llm_ms": 969.39,
+      "completion_tokens": 170,
+      "answer": "A \"Projects\" workspace page is visible with a sidebar navigation and a table of 8 projects (Cedar, Aster, Falcon, Birch, Quartz, Maple, Lunar, Willow) showing owner, city, status, and phase. The \"Aster\" row is highlighted/selected, with an \"Export selected\" button at the top right.",
+      "reasoning_preview": "Briefly describe what is currently visible: active app, window title or URL, main content or state in 1-2 short sentences.\n\nWe see Projects page, workspace side"
+    },
+    {
+      "label": "ask_highlighted_row",
+      "image": "fixtures/00.png",
+      "prompt": "Which project row is highlighted in light blue, and who is its owner?",
+      "upload_kb": 0.0,
+      "mac_enc_ms": 0.0,
+      "rtt_ms": 531.2,
+      "wire_ms": 275.2,
+      "decode_ms": 0.056,
+      "jpeg_ms": 0.0,
+      "ttft_ms": 62.59,
+      "prefill_tok_s": 510.8,
+      "decode_tok_s": 300.7,
+      "llm_ms": 255.81,
+      "completion_tokens": 57,
+      "answer": "The highlighted row is **Aster** \u2014 owner: **Nora**.",
+      "reasoning_preview": "We need answer: Aster, owner Nora. Visible. Highlighted light blue row second. Project Aster, owner Nora, London, Paused, Testing.\n\nConcise."
+    },
+    {
+      "label": "ask_second_screen",
+      "image": "fixtures/01.png",
+      "prompt": "List the column headers and tell me which row is highlighted now.",
+      "upload_kb": 29.2,
+      "mac_enc_ms": 2.85,
+      "rtt_ms": 1094.0,
+      "wire_ms": 595.5,
+      "decode_ms": 0.785,
+      "jpeg_ms": 7.97,
+      "ttft_ms": 346.21,
+      "prefill_tok_s": 3170.8,
+      "decode_tok_s": 628.8,
+      "llm_ms": 488.99,
+      "completion_tokens": 87,
+      "answer": "**Column headers:**\n- PROJECT\n- OWNER\n- CITY\n- STATUS\n- PHASE\n\n**Highlighted row:**\n- **Lunar** \u2014 Ravi, Austin, Active, Design",
+      "reasoning_preview": "List column headers and tell which row is highlighted now.\n\nVisible: PROJECT, OWNER, CITY, STATUS, PHASE\n\nHighlighted row: Lunar, Ravi, Austin, Active, Design ."
+    }
+  ]
+}

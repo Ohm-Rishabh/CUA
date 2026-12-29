@@ -1,0 +1,12 @@
+{"id": "case_00", "wav": "00.wav", "image": "00.png", "target": "Aster", "delegate": false, "prompt": "What is the name of the project highlighted in blue? Say just the name."}
+{"id": "case_01", "wav": "00.wav", "image": "01.png", "target": "Lunar", "delegate": false, "prompt": "What is the name of the project highlighted in blue? Say just the name."}
+{"id": "case_02", "wav": "01.wav", "image": "02.png", "target": "Helen", "delegate": false, "prompt": "Read the owner of the highlighted project. Just say their name."}
+{"id": "case_03", "wav": "01.wav", "image": "03.png", "target": "Nora", "delegate": false, "prompt": "Read the owner of the highlighted project. Just say their name."}
+{"id": "case_04", "wav": "02.wav", "image": "04.png", "target": "Dublin", "delegate": false, "prompt": "Which city is in the blue row? Answer with the city only."}
+{"id": "case_05", "wav": "02.wav", "image": "05.png", "target": "Berlin", "delegate": false, "prompt": "Which city is in the blue row? Answer with the city only."}
+{"id": "case_06", "wav": "03.wav", "image": "06.png", "target": "Falcon", "delegate": true, "prompt": "Create a calendar event for Friday at noon. Use the name of the highlighted project as the event title."}
+{"id": "case_07", "wav": "03.wav", "image": "07.png", "target": "Willow", "delegate": true, "prompt": "Create a calendar event for Friday at noon. Use the name of the highlighted project as the event title."}
+{"id": "case_08", "wav": "04.wav", "image": "08.png", "target": "Denver", "delegate": true, "prompt": "Look up the current weather for the city in the highlighted row and save the forecast to a file."}
+{"id": "case_09", "wav": "04.wav", "image": "09.png", "target": "Seattle", "delegate": true, "prompt": "Look up the current weather for the city in the highlighted row and save the forecast to a file."}
+{"id": "case_10", "wav": "05.wav", "image": "10.png", "target": "Cedar", "delegate": true, "prompt": "Export the highlighted project to a spreadsheet named after that project."}
+{"id": "case_11", "wav": "05.wav", "image": "11.png", "target": "Maple", "delegate": true, "prompt": "Export the highlighted project to a spreadsheet named after that project."}
